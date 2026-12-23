@@ -6,6 +6,6 @@
     "points_per_ghost": 200,
     "seed": 42,
     "level_max_time": 90,
-    "pacman_speed": 3,
+    "pacman_speed": 4,
     "ghosts_speed": 2
 }
