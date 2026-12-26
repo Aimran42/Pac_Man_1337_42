@@ -122,7 +122,7 @@ messages, never as a traceback.
 | `Up` / `Down` | Navigate the main menu |
 | `Esc` | Close the game from the main menu |
 
-### Rules
+### Rules 
 
 - Eat **all pacgums and super-pacgums** to clear a level.
 - Touching a ghost in chase mode costs one life. At 0 lives the game is over.
