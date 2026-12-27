@@ -361,7 +361,7 @@ glow), buttons and the HUD. Sprites are redrawn only when what they show changes
 ├── pyproject.toml / uv.lock project and locked dependencies
 ├── config.json              game configuration (JSON with comments)
 ├── mazegenerator-2.1.0-py3-none-any.whl   assigned A-Maze-ing package
-├── assets/                  PNG backgrounds (menu, instructions, game over...)
+├── assets/                  PNG backgrounds (menu, instructions, game over, background)
 ├── docs/                    team notes and project-management files
 └── src/
     ├── __main__.py          entry point: parses config, builds the window and scenes
